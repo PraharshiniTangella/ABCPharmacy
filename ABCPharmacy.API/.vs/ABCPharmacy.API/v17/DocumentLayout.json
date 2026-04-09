@@ -1,0 +1,212 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\controllers\\medicinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\controllers\\medicinescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\dtos\\medicineresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\dtos\\medicineresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\services\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\services\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\dtos\\medicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\repositories\\medicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\repositories\\medicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\repositories\\imedicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\repositories\\imedicinerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\abcpharmacy.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\abcpharmacy.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|c:\\users\\tpraharshini\\source\\repos\\abcpharmacy.api\\abcpharmacy.api\\data\\medicines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{24E2A6E6-B0E3-4DAC-8470-BE2AA6FC77FA}|ABCPharmacy.API\\ABCPharmacy.API.csproj|solutionrelative:abcpharmacy.api\\data\\medicines.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MedicineRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Repositories\\MedicineRepository.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Repositories\\MedicineRepository.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Repositories\\MedicineRepository.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\Repositories\\MedicineRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:44:19.201Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicinesController.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Controllers\\MedicinesController.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Controllers\\MedicinesController.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Controllers\\MedicinesController.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\Controllers\\MedicinesController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:46:22.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Program.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Program.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Program.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAABgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:47:38.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MedicineDTO.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\DTOs\\MedicineDTO.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\DTOs\\MedicineDTO.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\DTOs\\MedicineDTO.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\DTOs\\MedicineDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T21:12:50.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMedicineService.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Services\\IMedicineService.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Services\\IMedicineService.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Services\\IMedicineService.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\Services\\IMedicineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:45:02.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MedicineResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\DTOs\\MedicineResponseDto.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\DTOs\\MedicineResponseDto.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\DTOs\\MedicineResponseDto.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\DTOs\\MedicineResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:42:45.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MedicineService.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Services\\MedicineService.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Services\\MedicineService.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Services\\MedicineService.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\Services\\MedicineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:45:13.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Models\\Medicine.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Models\\Medicine.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Models\\Medicine.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\Models\\Medicine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:35:48.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IMedicineRepository.cs",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Repositories\\IMedicineRepository.cs",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Repositories\\IMedicineRepository.cs",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Repositories\\IMedicineRepository.cs",
+              "RelativeToolTip": "ABCPharmacy.API\\Repositories\\IMedicineRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:43:36.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "medicines.json",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Data\\medicines.json",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\Data\\medicines.json",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\Data\\medicines.json",
+              "RelativeToolTip": "ABCPharmacy.API\\Data\\medicines.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAByAwAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-08T20:36:31.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ABCPharmacy.API.csproj",
+              "DocumentMoniker": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\ABCPharmacy.API.csproj",
+              "RelativeDocumentMoniker": "ABCPharmacy.API\\ABCPharmacy.API.csproj",
+              "ToolTip": "C:\\Users\\tpraharshini\\source\\repos\\ABCPharmacy.API\\ABCPharmacy.API\\ABCPharmacy.API.csproj",
+              "RelativeToolTip": "ABCPharmacy.API\\ABCPharmacy.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-08T20:34:49.157Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

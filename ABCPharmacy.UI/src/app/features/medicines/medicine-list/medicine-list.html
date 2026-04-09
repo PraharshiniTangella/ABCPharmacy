@@ -1,0 +1,78 @@
+<div class="page">
+
+  <mat-card class="card">
+
+    <div class="header">
+      <h2>Medicine Inventory</h2>
+      <button mat-raised-button  color="primary" (click)="goToAdd()">
+        Add Medicine
+      </button>
+    </div>
+
+    <table mat-table [dataSource]="medicines()" class="mat-elevation-z2">
+
+      <!-- Name -->
+      <ng-container matColumnDef="fullName">
+        <th mat-header-cell *matHeaderCellDef>Name</th>
+        <td mat-cell *matCellDef="let med">{{ med.fullName }}</td>
+      </ng-container>
+
+      <!-- Expiry -->
+      <ng-container matColumnDef="expiryDate">
+        <th mat-header-cell *matHeaderCellDef>Expiry</th>
+        <td mat-cell *matCellDef="let med">{{ med.expiryDate | date }}</td>
+      </ng-container>
+
+      <!-- Quantity -->
+      <ng-container matColumnDef="quantity">
+        <th mat-header-cell *matHeaderCellDef>Qty</th>
+        <td mat-cell *matCellDef="let med">{{ med.quantity }}</td>
+      </ng-container>
+
+      <!-- Price -->
+      <ng-container matColumnDef="price">
+        <th mat-header-cell *matHeaderCellDef>Price</th>
+        <td mat-cell *matCellDef="let med">₹{{ med.price }}</td>
+      </ng-container>
+
+      <!-- Brand -->
+      <ng-container matColumnDef="brand">
+        <th mat-header-cell *matHeaderCellDef>Brand</th>
+        <td mat-cell *matCellDef="let med">{{ med.brand }}</td>
+      </ng-container>
+
+      <!-- Status -->
+      <ng-container matColumnDef="status">
+        <th mat-header-cell *matHeaderCellDef>Status</th>
+        <td mat-cell *matCellDef="let med">
+
+          <mat-chip color="warn" *ngIf="med.isExpiringSoon">
+            Expiring Soon
+          </mat-chip>
+
+          <mat-chip color="accent" *ngIf="med.isLowStock">
+            Low Stock
+          </mat-chip>
+
+          <mat-chip color="primary"
+            *ngIf="!med.isExpiringSoon && !med.isLowStock">
+            OK
+          </mat-chip>
+
+        </td>
+      </ng-container>
+
+      <!-- Header -->
+      <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+
+      <!-- Rows -->
+      <tr mat-row
+          *matRowDef="let row; columns: displayedColumns;"
+          [ngClass]="getRowClass(row)">
+      </tr>
+
+    </table>
+
+  </mat-card>
+
+</div>

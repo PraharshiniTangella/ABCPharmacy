@@ -1,0 +1,79 @@
+.page {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+  background: #f5f7fb;
+  min-height: 100vh;
+}
+
+.card {
+  width: 750px;
+  padding: 28px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.subtitle {
+  margin-top: 4px;
+  font-size: 13px;
+  color: #666;
+}
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.grid.single {
+  grid-template-columns: 1fr;
+}
+
+/* Full width fields */
+.full-width {
+  width: 100%;
+}
+
+/* Form fields spacing */
+mat-form-field {
+  width: 100%;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* Buttons */
+button[mat-raised-button] {
+  border-radius: 8px;
+  padding: 6px 18px;
+  text-transform: none;
+  font-weight: 500;
+}
+
+button[mat-stroked-button] {
+  border-radius: 8px;
+  text-transform: none;
+}
+
+/* Hover effect */
+button:hover {
+  opacity: 0.95;
+}
